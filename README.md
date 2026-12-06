@@ -1,2 +1,3 @@
 # Preemptive-Chicken-Feeder
 Gerçek Zamanlı Programlama dersi projesi. Java ve Swing ile geliştirilen kesintili EDF yemlik simülasyonu.
+Bu proje, Java ve Swing kullanılarak geliştirilen 90 saniyelik bir tavuk çiftliği simülasyonudur. Her tavuk ayrı bir iş parçacığı olarak çalışır ve üç kişilik yemliğe erişim, açlığa dayanma süresi en erken dolacak tavuğa öncelik veren kesintili EDF algoritmasıyla yönetilir. Uygulama JDK 17 veya üzeriyle VS Code terminalinden derlenip çalıştırılabilir. Terminalde yemliğe giriş ve çıkış olayları görüntülenir. --gui seçeneği canlı izleme penceresini açar ve simülasyon sonunda 10 tavuğun doygunluk grafiğini gösterir. --zor seçeneğiyle zorlu senaryo çalıştırılabilir.
